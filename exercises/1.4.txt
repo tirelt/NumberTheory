@@ -1,0 +1,3 @@
+no because N^2 - 1 can be divided by (N-1) and (N+1)
+
+for a < N such as a is not a square

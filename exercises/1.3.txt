@@ -1,0 +1,4 @@
+no because one of the three has to be a multiple of 3
+
+if n_1 % 3 = 1 then n_2 % 3 = 0
+if n_1 % 3 = 2 then n_2 % 3 = 1 and finally n_3 % 3 == 0
