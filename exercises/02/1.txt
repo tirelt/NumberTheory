@@ -1,0 +1,15 @@
+a/
+if a and b are divisible by 3. then c is as well which contractict the fact that they are co primes
+if a is not divisible by 3 then using the breakdown a = st, b = (s^2 - t^2)/2 and c = (s^2+t^2)/2
+given 3 is prime, 3 cannot divide s or t 
+so 
+s = 1 or 2 mod 3
+t = 1 or 2 mod 3
+so
+s^2 = 1 mod 3
+t^2 = 1 mod 3
+so b is divisible by 3
+
+for b to be not divisable by 3 either s or t needs to be divisable by 3. So 3 | a = st
+b/
+similar, if s and t are divisible by 5 then a, b,c not coprime.

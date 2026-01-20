@@ -1,0 +1,6 @@
+a/
+T5 = 15 -> (11,60,61),(91,60,109),(221,60,229)
+T6 = 21 -> (13,84,85),(187,84,205)
+T7 = 28 -> (15,112,113)
+b/ yes 
+we simply take s = 2*n+1 / t = 1 to generate the pythagorian triangle
